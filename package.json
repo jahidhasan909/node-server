@@ -1,0 +1,16 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "description": "simple practices ",
+  "repository": {
+    "type": "git",
+    "url": "git remote add origin https://github.com/jahidhasan909/node-server.git"
+  },
+  "license": "ISC",
+  "author": "jahid hasan",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
